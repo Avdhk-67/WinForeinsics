@@ -1,0 +1,44 @@
+2025-11-26 20:35:07,420 - __main__ - INFO - Starting WinForensics API server...
+2025-11-26 20:35:07,423 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.23.144:5000
+2025-11-26 20:35:07,423 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-26 20:35:07,424 - werkzeug - INFO -  * Restarting with stat
+2025-11-26 20:35:07,509 - __main__ - INFO - Starting WinForensics API server...
+2025-11-26 20:35:07,510 - werkzeug - WARNING -  * Debugger is active!
+2025-11-26 20:35:07,514 - werkzeug - INFO -  * Debugger PIN: 115-804-617
+2025-11-27 12:06:35,160 - werkzeug - INFO -  * Detected change in '/home/czarina/Downloads/WinForensics/backend/app.py', reloading
+2025-11-27 12:06:35,216 - werkzeug - INFO -  * Restarting with stat
+2025-11-27 12:06:35,393 - __main__ - INFO - Starting WinForensics API server...
+2025-11-27 12:06:35,397 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:06:35,400 - werkzeug - INFO -  * Debugger PIN: 115-804-617
+2025-11-27 12:19:37,356 - werkzeug - INFO -  * Detected change in '/home/czarina/Downloads/WinForensics/backend/app.py', reloading
+2025-11-27 12:19:37,377 - werkzeug - INFO -  * Restarting with stat
+2025-11-27 12:19:37,470 - __main__ - INFO - Starting WinForensics API server...
+2025-11-27 12:19:37,472 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:19:37,474 - werkzeug - INFO -  * Debugger PIN: 115-804-617
+2025-11-27 12:22:58,842 - werkzeug - INFO -  * Detected change in '/home/czarina/Downloads/WinForensics/backend/database.py', reloading
+2025-11-27 12:22:58,879 - werkzeug - INFO -  * Restarting with stat
+2025-11-27 12:22:58,976 - __main__ - INFO - Starting WinForensics API server...
+2025-11-27 12:22:58,978 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:22:58,980 - werkzeug - INFO -  * Debugger PIN: 115-804-617
+2025-11-27 12:37:45,426 - __main__ - INFO - Starting WinForensics API server...
+2025-11-27 12:37:45,429 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.10.23.144:5000
+2025-11-27 12:37:45,429 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-11-27 12:37:45,430 - werkzeug - INFO -  * Restarting with stat
+2025-11-27 12:37:45,516 - __main__ - INFO - Starting WinForensics API server...
+2025-11-27 12:37:45,518 - werkzeug - WARNING -  * Debugger is active!
+2025-11-27 12:37:45,521 - werkzeug - INFO -  * Debugger PIN: 124-022-466
+2025-11-27 12:40:45,334 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:40:45] "OPTIONS /api/register HTTP/1.1" 200 -
+2025-11-27 12:40:45,345 - __main__ - INFO - Activity logged: Otaku - registration
+2025-11-27 12:40:45,345 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:40:45] "POST /api/register HTTP/1.1" 200 -
+2025-11-27 12:40:56,436 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:40:56] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-11-27 12:40:56,446 - __main__ - INFO - Activity logged: Otaku - login
+2025-11-27 12:40:56,447 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:40:56] "POST /api/login HTTP/1.1" 200 -
+2025-11-27 12:42:27,301 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:42:27] "OPTIONS /api/login HTTP/1.1" 200 -
+2025-11-27 12:42:27,334 - __main__ - INFO - Activity logged: Otaku - login
+2025-11-27 12:42:27,335 - werkzeug - INFO - 127.0.0.1 - - [27/Nov/2025 12:42:27] "POST /api/login HTTP/1.1" 200 -

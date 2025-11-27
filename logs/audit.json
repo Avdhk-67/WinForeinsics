@@ -1,0 +1,28 @@
+[
+  {
+    "timestamp": "2025-11-27T12:40:45.344440",
+    "username": "Otaku",
+    "action": "registration",
+    "details": {
+      "status": "success",
+      "email": "112215094@cse.iiitp.ac.in",
+      "organization": "IIITP"
+    }
+  },
+  {
+    "timestamp": "2025-11-27T12:40:56.446083",
+    "username": "Otaku",
+    "action": "login",
+    "details": {
+      "status": "success"
+    }
+  },
+  {
+    "timestamp": "2025-11-27T12:42:27.333784",
+    "username": "Otaku",
+    "action": "login",
+    "details": {
+      "status": "success"
+    }
+  }
+]
